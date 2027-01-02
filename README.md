@@ -1,7 +1,7 @@
 # The Rajya Sabha, session by session
 
 An archive of the Rajya Sabha of India's Parliament since 1952: questions and answers, debates (as a list), bills,
-attendance, assurances, Special Mentions, and a page for every member. It is plain HTML with small JSON files beside it.
+attendance, assurances, Special Mentions, committees' reports and meetings (as a list), and a page for every member. It is plain HTML with small JSON files beside it.
 
 - Read it: https://lokshastraindia.github.io/parliament-archive-rs/
 - The other House: https://lokshastraindia.github.io/parliament-archive-ls/
